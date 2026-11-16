@@ -42,11 +42,8 @@ $logger->pushProcessor(new AnsiColorProcessor());
 
 ## Installation
 
-```json
-{
-    "repositories": [{ "type": "path", "url": "../azera-log" }],
-    "require": { "sailantis/azera-log": "dev-main" }
-}
+```bash
+composer require sailantis/azera-log
 ```
 
 ## License
